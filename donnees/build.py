@@ -116,6 +116,10 @@ Photo 26/11 haut-gauche|3 8 6 12 10 18 12 x 25 30 x x 16|1 8 6 12 10 18 18 x 25 
 Photo 26/11 haut-droite|3 4 12 12 15 24 6 x 25 30 40 x 22|1 4 6 12 10 12 18 x 25 30 x x 19|1 2 3 8 15 24 18 Y 25 30 x 50 20|228 137 258
 Photo 26/11 bas-gauche|4 6 9 8 20 18 9 16 x 30 40 x 20|4 4 9 8 15 12 x x x 30 40 x 19|1 2 9 12 20 24 9 16 25 30 40 50 25|215 141 298
 Photo 26/11 bas-droite|1 6 6 8 10 18 15 x Y 30 40 50 22|1 6 12 12 15 12 15 x 25 30 40 x 21|2 4 9 8 15 18 15 20 25 30 40 x 20|306 187 206
+Photo 03/12 haut-gauche|3 8 12 12 15 24 12 x 25 30 40 x 23|1 8 6 12 20 18 12 16 25 30 40 x 19|1 2 12 8 15 24 12 12 25 30 40 50 17|239 242 248
+Photo 03/12 haut-droite|4 8 9 12 10 24 18 8 25 30 40 x 19|4 8 6 16 15 24 18 24 25 30 40 x 22|1 8 6 12 15 24 9 x 25 30 40 x 21|241 267 226
+Photo 03/12 bas-gauche|1 6 6 12 20 18 18 x 25 30 40 x 17|1 6 12 16 10 18 15 x x 30 40 x 18|1 6 9 8 15 24 x x 25 30 40 50 21|228 201 264
+Photo 03/12 bas-droite|1 4 3 16 15 12 18 20 25 30 40 x 19|x 8 9 12 20 x x x 25 30 40 x 20|2 8 3 12 20 12 x x x 30 40 x 21|203 164 148
 """
 
 # Notes de lecture (valeurs déduites des totaux écrits)
@@ -142,6 +146,7 @@ NOTES = {
  "Photo 21/11 haut-droite": "R : total écrit 192, recalculé 182. G : deux « 100 » (case des 1 et brelan) = 3 yam's ; chance raturée lue 20 (cohérent avec 436). JM : sous-total écrit 59 mais les cases donnent 49, total 186 au lieu de 196.",
  "Photo 26/11 haut-droite": "JM : total entouré peu lisible (258 ?), recalculé 296 avec le « 100 » du carré compté comme 2e yam's. Gagnant inchangé.",
  "Photo 26/11 bas-droite": "G : total écrit 187, recalculé 189.",
+ "Photo 03/12 haut-droite": "R : total écrit 241, recalculé 242.",
  "PDF2 p8 haut-gauche": "R, ligne 4 illisible : retenu 8 d'après le sous-total 67.",
  "PDF2 p13 bas-gauche": "JM, ligne 4 comptée barrée d'après le sous-total 53.",
  "PDF2 p7 haut-gauche": "R, yam's raturé compté barré. JM : total écrit 259 mais le calcul donne 239 → égalité avec G (confirmé).",
