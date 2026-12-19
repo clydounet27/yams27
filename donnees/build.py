@@ -128,6 +128,10 @@ Photo 15/12 haut-gauche|1 6 6 8 10 18 18 x 25 30 40 50 23|x 4 12 20 15 18 12 24 
 Photo 15/12 haut-droite|4 8 9 12 20 24 x 20 25 30 40 x 17|x 6 6 12 20 24 12 24 25 30 x 50 21|2 6 12 8 15 18 18 x 25 30 x x 27|244 265 161
 Photo 15/12 bas-gauche|1 4 6 12 15 24 15 24 25 30 40 50 19|2 4 12 12 15 18 15 16 25 30 x x 21|2 8 6 12 20 6 12 20 25 30 40 x 21|265 205 202
 Photo 15/12 bas-droite|1 6 9 12 15 24 15 x 25 30 40 x 24|2 6 12 12 20 18 15 12 25 30 40 50 24|1 6 6 16 5 18 9 x 25 30 40 50 24|236 301 230
+Photo 19/12 haut-gauche|1 6 6 16 10 24 18 x x 30 x x 23|1 8 12 12 20 24 18 x 25 30 40 50 17|1 6 9 4 20 18 x Y 25 30 x 50 22|169 292 285
+Photo 19/12 haut-droite|4 8 9 12 15 18 15 20 25 30 40 x 19|2 4 9 16 15 18 18 16 25 30 40 x 27|1 8 6 16 20 24 15 x 25 30 40 x 18|250 255 238
+Photo 19/12 bas-gauche|x 8 12 16 20 12 15 16 25 30 40 x 19|1 8 9 8 20 x 6 20 25 30 40 x 26|2 6 12 12 20 12 18 20 25 30 40 x 22|248 194 254
+Photo 19/12 bas-droite|3 8 9 12 15 18 18 x 25 x 40 x 14|1 4 9 12 20 18 18 8 25 30 40 x 24|4 4 6 16 20 18 x x 25 30 40 50 12|197 244 260
 """
 
 # Notes de lecture (valeurs déduites des totaux écrits)
@@ -156,6 +160,8 @@ NOTES = {
  "Photo 26/11 bas-droite": "G : total écrit 187, recalculé 189.",
  "Photo 03/12 haut-droite": "R : total écrit 241, recalculé 242.",
  "Photo 06/12 bas-droite": "Totaux non écrits sur la feuille : calculés à partir des cases.",
+ "Photo 19/12 haut-droite": "G : chance lue 27 (cohérent avec le total 255).",
+ "Photo 19/12 bas-gauche": "G : sous-total écrit 47 mais les cases donnent 46 (case des 6 barrée), total 193 au lieu de 194. Gagnant inchangé.",
  "PDF2 p8 haut-gauche": "R, ligne 4 illisible : retenu 8 d'après le sous-total 67.",
  "PDF2 p13 bas-gauche": "JM, ligne 4 comptée barrée d'après le sous-total 53.",
  "PDF2 p7 haut-gauche": "R, yam's raturé compté barré. JM : total écrit 259 mais le calcul donne 239 → égalité avec G (confirmé).",
