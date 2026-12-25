@@ -361,14 +361,14 @@ const niceStep=m=>m<=25?5:m<=60?10:m<=120?20:m<=250?50:100;
   const all=G.flatMap(g=>P.map(p=>({g,p,t:tot(g,p)})));
   const link=e=>`<a data-g="${e.g.id}">partie ${e.g.id}</a>`;
   const list=(title,arr,f)=>`<div class="box"><h2>${title}</h2><ul class="records">${arr.map(e=>`<li><span>${tag(e.p)} ${link(e)}</span><span class="num">${f(e)}</span></li>`).join("")}</ul></div>`;
-  const top=[...all].sort((a,b)=>b.t-a.t).slice(0,10), low=[...all].sort((a,b)=>a.t-b.t).slice(0,10);
+  const top=[...all].sort((a,b)=>b.t-a.t).slice(0,20), low=[...all].sort((a,b)=>a.t-b.t).slice(0,10);
   const lowWin=G.map(g=>({g,p:g.winners[0],t:tot(g,g.winners[0])})).sort((a,b)=>a.t-b.t).slice(0,5);
   const highLose=all.filter(e=>!e.g.winners.includes(e.p)).sort((a,b)=>b.t-a.t).slice(0,5);
   const multi=all.filter(e=>e.g.players[e.p].yams>=2).sort((a,b)=>b.g.players[b.p].yams-a.g.players[a.p].yams||b.t-a.t);
   const margin=G.map(g=>{const s=P.map(p=>tot(g,p)).sort((a,b)=>b-a);return{g,p:g.winners[0],t:s[0]-s[1]}});
   const big=[...margin].sort((a,b)=>b.t-a.t).slice(0,5), tight=[...margin].sort((a,b)=>a.t-b.t).slice(0,5);
   const sums=G.map(g=>({g,p:g.winners[0],t:P.reduce((s,p)=>s+tot(g,p),0)})).sort((a,b)=>b.t-a.t).slice(0,5);
-  $("#recgrid").innerHTML=list("10 meilleurs scores",top,e=>e.t)+list("10 scores les plus bas",low,e=>e.t)
+  $("#recgrid").innerHTML=list("20 meilleurs scores",top,e=>e.t)+list("10 scores les plus bas",low,e=>e.t)
     +list("Plusieurs yam's dans une partie",multi,e=>`${e.g.players[e.p].yams} yam's · ${e.t}`)
     +list("Plus beaux scores perdants",highLose,e=>e.t)+list("Victoires avec le plus petit score",lowWin,e=>e.t)
     +list("Plus larges victoires (écart avec le 2e)",big,e=>"+"+e.t)+list("Victoires les plus serrées",tight,e=>e.t?"+"+e.t:"égalité")
